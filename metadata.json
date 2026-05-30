@@ -1,0 +1,6 @@
+{
+  "name": "Lovoya",
+  "description": "The Dating & Travel Project: Connecting hearts, exploring the world. Find your perfect match, plan romantic trips, and create lifetime memories together.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

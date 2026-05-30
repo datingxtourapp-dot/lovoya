@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Caveat:wght@400..700&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-cursive: "Caveat", cursive;
+  --font-sans: "Inter", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  
+  --color-warm-beige: #f9f6f0;
+  --color-parchment: #f4eee1;
+  --color-deep-slate: #13242c;
+  --color-clay: #c86b59;
+}
+
+/* Custom Scrapbook Styling */
+.torn-paper-bottom {
+  clip-path: polygon(
+    0% 0%, 5% 2%, 10% 1%, 15% 3%, 20% 0%, 25% 2%, 30% 1%, 35% 3%, 40% 0%, 
+    45% 2%, 50% 1%, 55% 3%, 60% 0%, 65% 2%, 70% 1%, 75% 3%, 80% 0%, 
+    85% 2%, 90% 1%, 95% 3%, 100% 0%, 100% 100%, 0% 100%
+  );
+}
+
+.torn-paper-top {
+  clip-path: polygon(
+    0% 3%, 5% 0%, 10% 2%, 15% 0%, 20% 3%, 25% 1%, 30% 2%, 35% 0%, 40% 3%, 
+    45% 1%, 50% 2%, 55% 0%, 60% 3%, 65% 1%, 70% 2%, 75% 0%, 80% 3%, 
+    85% 1%, 90% 2%, 95% 0%, 100% 3%, 100% 100%, 0% 100%
+  );
+}
+
+/* Custom animations and glow effects */
+.polaroid-shadow {
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08), 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.tape-highlight {
+  background: rgba(244, 238, 225, 0.7);
+  backdrop-filter: blur(1px);
+}
+
